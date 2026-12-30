@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 144" width="900" height="144" role="img" aria-labelledby="title desc">
+  <title id="title">耿海滨 · Haibin Geng</title>
+  <desc id="desc">A vermilion sun above a quiet stretch of sea, a sailboat and a headland.</desc>
+  <defs>
+    <clipPath id="coast"><rect width="900" height="144" rx="14"/></clipPath>
+    <clipPath id="water"><path d="M238 147Q300 119 366 123T504 112Q539 103 578 105L900 100V148Z"/></clipPath>
+  </defs>
+  <g clip-path="url(#coast)">
+    <path fill="#faf5e9" d="M0 0H900V144H0Z"/>
+    <circle cx="690" cy="73" r="50" fill="#d9542a"/>
+    <g stroke="#faf5e9" stroke-linecap="round" fill="none">
+      <path d="M603 72H658M641 77H666M709 87H803M638 96H742M633 100H747" stroke-width="2.3"/>
+      <path d="M686 91H763M664 68H640M609 83H651" stroke-width="1.2"/>
+    </g>
+    <path fill="#c4d1c7" d="M276 144L367 111L414 104L443 90L472 96L498 86L523 93L545 92L572 99L624 100L652 104H900V144Z"/>
+    <path fill="#91b0ac" d="M632 106L691 96L714 95L728 88L739 88L767 72L796 81L838 63L900 55V115Z"/>
+    <path fill="#537d80" d="M703 106L761 92L783 91L820 73L851 78L900 44V121L726 112Z"/>
+    <path fill="#325861" d="M747 111L816 92L831 93L856 80L869 78L900 64V121Z"/>
+    <g clip-path="url(#water)">
+      <path fill="#487d82" d="M216 99H900V144H216Z"/>
+      <path fill="#234e59" d="M213 146Q349 112 449 119T626 124Q733 112 923 114V147Z"/>
+      <g fill="none" stroke="#fcf3df" stroke-linecap="round">
+        <path stroke-width="1.5" d="M426 118L524 113M493 121L547 119M600 111L643 110M618 119L638 118M747 111L780 110M456 131L503 128M540 129L602 126M792 117L830 116"/>
+        <path stroke-width="2.4" d="M649 107H725M672 112H715M659 117H710M684 122H723M672 128H695"/>
+      </g>
+      <path stroke="#e57d4c" stroke-linecap="round" stroke-width="2" d="M683 109H717M662 114H684M695 120H732M698 127H710"/>
+    </g>
+    <g fill="#143844">
+      <path d="M244 145Q313 121 368 131T501 140Q536 135 563 136T621 141Q688 145 752 127L792 121L828 112L846 113L863 106L872 107L900 94V149Z"/>
+      <path d="M552 110L589 110L583 115L558 115Z"/>
+      <path d="M571 75V108H550Q563 94 571 75Z"/>
+    </g>
+    <path d="M574 82L588 108H574Z" fill="#c54c25"/>
+    <g stroke="#193c45" stroke-width="2.6" stroke-linecap="round" fill="none">
+      <path d="M465 46Q474 45 479 51Q484 43 495 42M510 29Q516 28 520 33Q525 27 531 27M521 54Q526 53 529 57Q532 52 538 52"/>
+    </g>
+    <g fill="#13303b">
+      <text x="40" y="73" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-weight="700" letter-spacing="5" font-size="49">耿海滨</text>
+      <text x="42" y="112" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="30">Haibin Geng</text>
+    </g>
+  </g>
+</svg>
